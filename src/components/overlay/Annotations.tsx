@@ -46,7 +46,7 @@ export function Annotations() {
               {/* Expanded detail card */}
               {isSelected && (
                 <div
-                  className={`mt-2 w-56 rounded-lg p-3 font-sans text-sm backdrop-blur-md ${
+                  className={`mt-2 w-48 rounded-lg p-3 font-sans text-sm backdrop-blur-md sm:w-56 ${
                     theme === 'dark'
                       ? 'border border-cyan-glow/20 bg-space-black/80 text-gray-200'
                       : 'border border-gray-200 bg-white/90 text-gray-700'

@@ -9,12 +9,12 @@ export default function HUD() {
   const { flyToLocation, resetView } = useEarthControls();
 
   return (
-    <nav className="fixed bottom-8 left-1/2 z-40 -translate-x-1/2">
+    <nav className="fixed bottom-4 left-1/2 z-40 -translate-x-1/2 pb-[env(safe-area-inset-bottom)] sm:bottom-8">
       <motion.div
         initial={{ y: 40, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ delay: 0.5, duration: 0.6 }}
-        className={`flex items-center gap-3 rounded-full px-4 py-2 backdrop-blur-md ${
+        className={`flex items-center gap-2 rounded-full px-3 py-2 backdrop-blur-md sm:gap-3 sm:px-4 ${
           theme === 'dark'
             ? 'border border-cyan-glow/20 bg-space-black/60'
             : 'border border-gray-200 bg-white/60'
@@ -49,7 +49,7 @@ export default function HUD() {
               key={loc.id}
               onClick={() => flyToLocation(loc.id)}
               type="button"
-              className="group relative flex items-center gap-2"
+              className="group relative flex items-center gap-2 p-1"
               aria-label={`Navigate to ${loc.title}`}
             >
               <motion.div

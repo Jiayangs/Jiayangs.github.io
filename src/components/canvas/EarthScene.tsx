@@ -4,6 +4,7 @@ import { TechEarth } from './TechEarth';
 import { StarField } from './StarField';
 import { LocationMarkers } from './LocationMarkers';
 import { CameraRig } from './CameraRig';
+import { DataFlowLines } from './DataFlowLines';
 import { Annotations } from '../overlay/Annotations';
 import { useAppStore } from '../../store/useAppStore';
 
@@ -38,6 +39,7 @@ export default function EarthScene() {
         />
         <TechEarth>
           <LocationMarkers />
+          <DataFlowLines />
           <Annotations />
         </TechEarth>
         <StarField />

@@ -7,7 +7,7 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={toggleTheme}
-      className="fixed top-6 right-6 z-50 flex h-10 w-10 items-center justify-center rounded-full border border-current/20 bg-white/10 backdrop-blur-sm transition-all hover:scale-110 hover:bg-white/20"
+      className="fixed top-4 right-4 z-50 flex h-11 w-11 items-center justify-center rounded-full border border-current/20 bg-white/10 backdrop-blur-sm transition-all hover:scale-110 hover:bg-white/20 sm:top-6 sm:right-6 sm:h-10 sm:w-10"
       aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
       type="button"
     >
