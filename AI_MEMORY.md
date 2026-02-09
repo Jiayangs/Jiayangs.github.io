@@ -1,8 +1,8 @@
 # AI Memory - Personal Website Project
 
 ## Current Status
-- **Phase**: 3 Complete + Post-MVP optimizations
-- **Status**: MVP functional with loading screen and code splitting
+- **Phase**: 3 Complete + Post-MVP optimizations done
+- **Status**: MVP functional with loading screen, code splitting, data flow arcs, mobile responsive
 
 ## Architecture Decisions
 - Astro 5.17.1 + React 19 Islands for SSG + interactive 3D
@@ -29,7 +29,7 @@
 
 ## File Structure Summary
 - `src/components/App.tsx` — Single React island entry point (lazy loads EarthScene)
-- `src/components/canvas/` — TechEarth, EarthScene, StarField, LocationMarkers, CameraRig
+- `src/components/canvas/` — TechEarth, EarthScene, StarField, LocationMarkers, CameraRig, DataFlowLines
 - `src/components/overlay/` — Annotations (drei Html)
 - `src/components/ui/` — ThemeToggle, HUD, LoadingScreen
 - `src/store/useAppStore.ts` — Zustand global state
@@ -48,7 +48,17 @@
 - Static output, deployed via `withastro/action` + pnpm
 - `site` in astro.config.mjs commented out until username known
 
+## Responsive Design
+- HUD: `safe-area-inset-bottom` for iPhone, smaller gap on mobile
+- ThemeToggle: 44px touch target on mobile, 40px on desktop
+- Annotations: narrower card (w-48) on mobile, w-56 on desktop
+- BaseLayout: `viewport-fit=cover` for notch support
+
+## Git Commits
+1. `cd21d01` — feat: complete 3D portfolio MVP with interactive earth globe
+2. `208a664` — feat: add animated data flow arcs and mobile responsive polish
+
 ## Next Steps (Future)
-- Add DataFlowLines (animated arcs between locations)
-- Polish responsive design for mobile
-- Set up actual GitHub repo and deploy
+- Set up GitHub repo (`JS.github.io`) and deploy
+- Add more location details and content
+- Performance profiling on mobile devices
