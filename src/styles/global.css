@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-space-black: #050510;
+  --color-cyan-glow: #00f0ff;
+  --color-neon-green: #39ff14;
+  --color-surface-light: #f8f9fa;
+  --color-surface-dark: #0a0a1a;
+  --color-grid-line-dark: rgba(0, 240, 255, 0.15);
+  --color-grid-line-light: rgba(50, 50, 50, 0.2);
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+html {
+  font-family: var(--font-family-sans);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Light mode (default) */
+:root {
+  --bg-primary: var(--color-surface-light);
+  --text-primary: #1a1a2e;
+}
+
+/* Dark mode */
+.dark {
+  --bg-primary: var(--color-space-black);
+  --text-primary: #e0e0e0;
+}

@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import App from '../components/App.tsx';
+---
+
+<BaseLayout title="Jiayang Sun | Digital Twin Earth">
+  <main class="fixed inset-0">
+    <App client:only="react" />
+  </main>
+</BaseLayout>
