@@ -4,8 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import glsl from 'vite-plugin-glsl';
 
 export default defineConfig({
-  // TODO: Uncomment and replace with your GitHub username before deployment
-  // site: 'https://<USERNAME>.github.io',
+  site: 'https://jiayangs.github.io',
   output: 'static',
   integrations: [react()],
   vite: {
